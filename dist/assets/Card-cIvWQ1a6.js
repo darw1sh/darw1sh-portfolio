@@ -1,0 +1,1 @@
+import{j as a}from"./index-DdOZvyIj.js";function s({children:r,className:o=""}){return a.jsx("div",{className:`rounded-3xl border border-white/10 bg-surface-light p-6 shadow-soft backdrop-blur-2xl transition-colors duration-300 dark:border-white/10 dark:bg-surface-dark ${o}`,children:r})}export{s as C};

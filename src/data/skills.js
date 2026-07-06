@@ -1,0 +1,66 @@
+export const skillGroups = [
+  {
+    title: 'Frontend',
+    description: 'Interface, styling, and client-side application stack.',
+    skills: [
+      { name: 'HTML5', level: 94 },
+      { name: 'CSS3', level: 92 },
+      { name: 'JavaScript (ES6+)', level: 90 },
+      { name: 'TypeScript', level: 84 },
+      { name: 'React 19', level: 88 },
+      { name: 'Angular', level: 72 },
+      { name: 'Tailwind CSS v4', level: 86 },
+      { name: 'Bootstrap', level: 82 },
+      { name: 'SCSS / SASS', level: 80 },
+    ],
+  },
+  {
+    title: 'Backend',
+    description: 'APIs, authentication, and server-side fundamentals.',
+    skills: [
+      { name: 'Node.js', level: 82 },
+      { name: 'Express', level: 80 },
+      { name: 'Nest.js', level: 70 },
+      { name: 'REST APIs', level: 82 },
+      { name: 'Authentication', level: 76 },
+      { name: 'OpenAI API Integration', level: 74 },
+    ],
+  },
+  {
+    title: 'Database',
+    description: 'Data layer and query fundamentals.',
+    skills: [
+      { name: 'MongoDB', level: 78 },
+      { name: 'SQL', level: 76 },
+      { name: 'Database Fundamentals', level: 78 },
+    ],
+  },
+  {
+    title: 'Tools',
+    description: 'Daily workflow and delivery tools.',
+    skills: [
+      { name: 'Git', level: 90 },
+      { name: 'GitHub', level: 92 },
+      { name: 'VS Code', level: 98 },
+      { name: 'Postman', level: 84 },
+      { name: 'Figma', level: 80 },
+      { name: 'Vercel', level: 82 },
+      { name: 'GitHub Pages', level: 82 },
+      { name: 'Codex', level: 80 },
+      { name: 'Claude', level: 76 },
+      { name: 'Microsoft Office', level: 84 },
+    ],
+  },
+  {
+    title: 'AI & Principles',
+    description: 'AI background and engineering practices.',
+    skills: [
+      { name: 'Python', level: 76 },
+      { name: 'Computer Vision', level: 78 },
+      { name: 'AI Integration', level: 76 },
+      { name: 'SOLID Principles', level: 80 },
+      { name: 'Design Patterns', level: 76 },
+      { name: 'Team Collaboration', level: 86 },
+    ],
+  },
+];
